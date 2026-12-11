@@ -2,6 +2,7 @@ import { createRequire } from 'module';
 
 const require = createRequire(import.meta.url);
 
+
 // Until durable lead delivery is configured, trigger the form's WhatsApp fallback.
 export default function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
