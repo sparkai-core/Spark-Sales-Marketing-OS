@@ -7,3 +7,5 @@ out/
 .DS_Store
 *.tsbuildinfo
 config.bat
+
+# restored after malware cleanup
